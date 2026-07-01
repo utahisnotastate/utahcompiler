@@ -1,0 +1,15 @@
+[package]
+name = "utah-ml"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Utah ML-driven optimization: RL phase ordering, GNN register allocation"
+
+[dependencies]
+utah-ir = { path = "../utah-ir" }
+utah-passes = { path = "../utah-passes" }
+serde.workspace = true
+serde_json.workspace = true
+rand.workspace = true
+petgraph.workspace = true
+tracing.workspace = true

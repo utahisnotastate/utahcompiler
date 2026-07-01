@@ -1,0 +1,25 @@
+[package]
+name = "utah"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Utah Omni-Compiler CLI and driver"
+
+[[bin]]
+name = "utah"
+path = "src/main.rs"
+
+[dependencies]
+utah-ir = { path = "../crates/utah-ir" }
+utah-frontend = { path = "../crates/utah-frontend" }
+utah-passes = { path = "../crates/utah-passes" }
+utah-verify = { path = "../crates/utah-verify" }
+utah-backend = { path = "../crates/utah-backend" }
+utah-runtime = { path = "../crates/utah-runtime" }
+utah-ml = { path = "../crates/utah-ml" }
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+thiserror.workspace = true

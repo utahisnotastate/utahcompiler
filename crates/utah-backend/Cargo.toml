@@ -1,0 +1,23 @@
+[package]
+name = "utah-backend"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Utah omni-backend: polymorphic ISA synthesis and heterogeneous targets"
+
+[dependencies]
+utah-ir = { path = "../utah-ir" }
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+cranelift-codegen.workspace = true
+cranelift-frontend.workspace = true
+cranelift-module.workspace = true
+cranelift-jit.workspace = true
+cranelift-object.workspace = true
+target-lexicon.workspace = true
+
+[features]
+default = []
+jit = []

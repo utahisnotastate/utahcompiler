@@ -1,0 +1,15 @@
+[package]
+name = "utah-passes"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Utah optimization pass pipeline and polyhedral transforms"
+
+[dependencies]
+utah-ir = { path = "../utah-ir" }
+utah-verify = { path = "../utah-verify" }
+serde.workspace = true
+indexmap.workspace = true
+petgraph.workspace = true
+rand.workspace = true
+tracing.workspace = true

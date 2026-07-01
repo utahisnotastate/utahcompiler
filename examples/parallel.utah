@@ -1,0 +1,13 @@
+fn dot(a: i64, b: i64) -> i64 {
+    return a * b + a * b;
+}
+
+parallel fn matmul_step() -> i64 {
+    let x = 4;
+    let y = 5;
+    return dot(x, y);
+}
+
+fn main() -> i64 {
+    return matmul_step();
+}

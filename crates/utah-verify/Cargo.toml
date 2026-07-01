@@ -1,0 +1,20 @@
+[package]
+name = "utah-verify"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Utah formal verification, SMT hooks, and translation validation"
+
+[dependencies]
+utah-ir = { path = "../utah-ir" }
+serde.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+
+[features]
+default = []
+z3 = ["dep:z3"]
+
+[dependencies.z3]
+version = "0.12"
+optional = true
